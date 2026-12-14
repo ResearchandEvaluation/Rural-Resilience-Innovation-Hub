@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CYBHI Behavioral Health Training Crosswalk | Population Health Innovation Lab</title>
+<meta name="description" content="Explore five behavioral health trainings from the CYBHI Training Crosswalk by MTSS tier. A Rural Resilience Innovation Hub resource from the Population Health Innovation Lab (PHIL).">
+<style>
+/*
+  VOICE: calm, educational public health guide from PHIL; plain words, generous space.
+  IDEA: a printed program flyer that unfolds: pyramid on the front, training cards inside.
+  PICTURE: the MTSS pyramid in PHIL green, teal and navy, each layer opening its tier.
+  COLOUR and TYPE: white ground, PHIL Navy bands, Green / Teal / Navy as tier colours; system sans.
+  LAYOUT: navy header, pyramid beside tier panels, filter bar, single column of training cards.
+
+  ===== PHIL TRAINING GUIDE: ALL STYLES ARE SCOPED TO .phil-tg =====
+  To change brand colours, edit the variables in the .phil-tg block below.
+*/
+html,body{margin:0;background:#fff}
+.phil-tg{
+  --navy:#12365B; --green:#039862; --teal:#377E8D;
+  --t1:#027A4F; --t2:#2F6E7B; --t3:#12365B;          /* tier badge colours (AA contrast with white text) */
+  --t1-bg:#E6F5EE; --t2-bg:#E7F1F3; --t3-bg:#E8EDF3;  /* tier tints */
+  --ink:#1B2733; --muted:#4A5866; --line:#D9E1E8; --paper:#F5F8FA; --flag:#8A4B00; --flag-bg:#FFF4E0;
+  color-scheme:light; color:var(--ink); background:#fff;
+  font:17px/1.6 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-text-size-adjust:100%;
+}
+.phil-tg *,.phil-tg *::before,.phil-tg *::after{box-sizing:border-box;min-width:0}
+.phil-tg h1,.phil-tg h2,.phil-tg h3,.phil-tg p,.phil-tg ul,.phil-tg dl,.phil-tg dd{margin:0;padding:0}
+.phil-tg ul{list-style:none}
+.phil-tg a{color:var(--t2);text-underline-offset:3px}
+.phil-tg a:hover{color:var(--navy)}
+.phil-tg :focus-visible{outline:3px solid #F2B705;outline-offset:2px;border-radius:4px}
+.phil-tg .tg-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.phil-tg .tg-wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px)}
+.phil-tg svg.tg-i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+
+/* PHIL site banner: shared across PHIL's independently hosted resources (matches the Community Health Data Dashboard) */
+.phil-tg .tg-banner{background:#fff;border-bottom:1px solid #dee3e8;padding:20px 24px;font-family:"Avenir Next LT Pro","Avenir Next",Avenir,Arial,Helvetica,sans-serif}
+.phil-tg .tg-banner-in{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.phil-tg .tg-logo{display:inline-flex;padding:8px 0;border-radius:6px}
+.phil-tg .tg-logo img{height:66px;width:auto;max-width:none;display:block}
+.phil-tg .tg-back{min-height:40px;display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:#02784d;color:#fff;font-size:14px;font-weight:600;line-height:1.3;text-decoration:none}
+.phil-tg .tg-back:hover{background:#01603d;color:#fff}
+.phil-tg .tg-back svg{width:18px;height:18px}
+
+/* Card call to action */
+.phil-tg .tg-cta{border-top:1px solid var(--line);padding:16px 20px 20px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.phil-tg .tg-cta-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;font-size:15.5px;text-decoration:none}
+.phil-tg .tg-cta-btn:hover{background:var(--t2);color:#fff}
+.phil-tg .tg-cta-btn svg{width:18px;height:18px}
+.phil-tg .tg-cta p{color:var(--muted);font-size:15px;flex:1 1 260px}
+
+/* Header */
+.phil-tg .tg-head{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.phil-tg .tg-head::after{content:"";position:absolute;right:-60px;bottom:-60px;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(3,152,98,.55),rgba(55,126,141,0) 70%);pointer-events:none}
+.phil-tg .tg-head .tg-wrap{padding-block:clamp(28px,5vw,56px);position:relative;z-index:1}
+.phil-tg .tg-brand{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:15px;color:#CFE3EC}
+.phil-tg .tg-brand strong{color:#fff;font-weight:700}
+.phil-tg .tg-brand span[aria-hidden]{width:1px;height:18px;background:#5E7D9A}
+.phil-tg .tg-head h1{font-size:clamp(30px,4.6vw,48px);line-height:1.08;font-weight:700;margin:14px 0 14px;text-wrap:balance;color:#fff}
+.phil-tg .tg-intro{max-width:66ch;color:#E6EEF4;font-size:17px}
+.phil-tg .tg-facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.phil-tg .tg-facts li{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  padding:6px 14px;border-radius:999px;font-size:15px}
+
+/* Section headings */
+.phil-tg section{padding-block:clamp(32px,5vw,60px)}
+.phil-tg .tg-h2{font-size:clamp(24px,3vw,32px);line-height:1.15;color:var(--navy);font-weight:700;text-wrap:balance}
+.phil-tg .tg-lede{color:var(--muted);max-width:66ch;margin-top:8px}
+
+/* MTSS pyramid */
+.phil-tg .tg-mtss-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:28px}
+.phil-tg .tg-pyr{width:100%;max-width:460px;height:auto;display:block;margin:0 auto;overflow:visible}
+.phil-tg .tg-layer{cursor:pointer;transition:opacity .2s}
+.phil-tg .tg-layer path.tg-shape{transition:transform .2s;transform-box:fill-box;transform-origin:center}
+.phil-tg .tg-pyr[data-active] .tg-layer{opacity:.38}
+.phil-tg .tg-pyr[data-active="1"] .tg-layer[data-tier="1"],
+.phil-tg .tg-pyr[data-active="2"] .tg-layer[data-tier="2"],
+.phil-tg .tg-pyr[data-active="3"] .tg-layer[data-tier="3"]{opacity:1}
+.phil-tg .tg-layer:hover{opacity:1}
+.phil-tg .tg-pyr text{font-family:inherit;fill:#fff}
+.phil-tg .tg-link-note{display:flex;gap:10px;align-items:center;justify-content:center;margin:14px auto 0;max-width:460px;
+  background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-weight:600;color:var(--navy);font-size:15px;text-align:left}
+.phil-tg .tg-tiers{display:grid;gap:12px}
+.phil-tg .tg-tier{border:1px solid var(--line);border-left:6px solid var(--c);border-radius:12px;background:#fff}
+.phil-tg .tg-tier[data-tier="1"]{--c:var(--green);--bg:var(--t1-bg);--tx:var(--t1)}
+.phil-tg .tg-tier[data-tier="2"]{--c:var(--teal);--bg:var(--t2-bg);--tx:var(--t2)}
+.phil-tg .tg-tier[data-tier="3"]{--c:var(--navy);--bg:var(--t3-bg);--tx:var(--t3)}
+.phil-tg .tg-tier[open]{background:var(--bg)}
+.phil-tg .tg-tier summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:14px 16px;min-height:44px}
+.phil-tg .tg-tier summary::-webkit-details-marker,.phil-tg .tg-card summary::-webkit-details-marker{display:none}
+.phil-tg .tg-tier .tg-ticon{width:44px;height:44px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;grid-row:span 2}
+.phil-tg .tg-tier .tg-ticon svg{width:24px;height:24px}
+.phil-tg .tg-tname{font-weight:700;font-size:18px;color:var(--tx);line-height:1.25}
+.phil-tg .tg-tdesc{grid-column:2;color:var(--ink);font-size:15.5px;line-height:1.45}
+.phil-tg .tg-chev{grid-row:1/span 2;grid-column:3;width:22px;height:22px;transition:transform .2s;color:var(--muted)}
+.phil-tg details[open]>summary .tg-chev{transform:rotate(180deg)}
+.phil-tg .tg-tbody{padding:0 16px 16px 74px;font-size:15.5px}
+.phil-tg .tg-tbody p+p,.phil-tg .tg-tbody p+ul{margin-top:8px}
+.phil-tg .tg-tbody ul{list-style:disc;padding-left:20px}
+.phil-tg .tg-tbody .tg-k{font-weight:700;color:var(--tx)}
+.phil-tg .tg-about{margin-top:20px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.phil-tg .tg-about summary{cursor:pointer;padding:14px 16px;font-weight:700;color:var(--navy);display:flex;gap:10px;align-items:center;min-height:44px;list-style:none}
+.phil-tg .tg-about summary::-webkit-details-marker{display:none}
+.phil-tg .tg-about summary .tg-chev{margin-left:auto}
+.phil-tg .tg-about-body{padding:0 16px 18px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));font-size:15.5px}
+.phil-tg .tg-about-body h3{font-size:16px;color:var(--navy);margin-bottom:4px}
+
+/* Filter + controls */
+.phil-tg .tg-cross{background:var(--paper);border-top:1px solid var(--line)}
+.phil-tg .tg-bar{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;margin:24px 0 8px}
+.phil-tg .tg-filters{display:flex;flex-wrap:wrap;gap:8px}
+.phil-tg button{font:inherit;cursor:pointer}
+.phil-tg .tg-fbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font-size:15.5px;font-weight:600}
+.phil-tg .tg-fbtn:hover{border-color:var(--navy)}
+.phil-tg .tg-fbtn[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.phil-tg .tg-fbtn[data-filter="1"][aria-pressed="true"]{background:var(--t1);border-color:var(--t1)}
+.phil-tg .tg-fbtn[data-filter="2"][aria-pressed="true"]{background:var(--t2);border-color:var(--t2)}
+.phil-tg .tg-fbtn .tg-count{font-weight:400;opacity:.85}
+.phil-tg .tg-actions{display:flex;flex-wrap:wrap;gap:8px}
+.phil-tg .tg-abtn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;border-radius:8px;border:0;background:transparent;color:var(--navy);font-weight:600;font-size:15.5px;text-decoration:underline;text-underline-offset:3px}
+.phil-tg .tg-abtn:hover{background:#E8EEF3}
+.phil-tg .tg-status{color:var(--muted);font-size:15px;margin-bottom:14px}
+
+/* Training cards */
+.phil-tg .tg-cards{display:grid;gap:14px}
+.phil-tg .tg-cards>li.is-hidden{display:none}
+.phil-tg .tg-card{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 2px rgba(18,54,91,.06)}
+.phil-tg .tg-card[open]{box-shadow:0 6px 22px rgba(18,54,91,.1);border-color:#B9C8D5}
+.phil-tg .tg-card>summary{list-style:none;cursor:pointer;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;border-radius:14px}
+.phil-tg .tg-card>summary:hover .tg-name{text-decoration:underline;text-underline-offset:4px}
+.phil-tg .tg-name{font-size:20px;line-height:1.25;font-weight:700;color:var(--navy)}
+.phil-tg .tg-badges{display:flex;flex-wrap:wrap;gap:6px;grid-column:1}
+.phil-tg .tg-badge{display:inline-flex;align-items:center;gap:5px;padding:3px 10px 3px 7px;border-radius:999px;color:#fff;font-size:13.5px;font-weight:700;line-height:1.4;white-space:nowrap}
+.phil-tg .tg-badge svg{width:15px;height:15px;stroke-width:2}
+.phil-tg .tg-badge.t1{background:var(--t1)}.phil-tg .tg-badge.t2{background:var(--t2)}.phil-tg .tg-badge.t3{background:var(--t3)}
+.phil-tg .tg-short{grid-column:1;color:var(--ink);font-size:16px;line-height:1.5}
+.phil-tg .tg-dur{grid-column:1;display:inline-flex;gap:8px;align-items:center;color:var(--muted);font-size:15px}
+.phil-tg .tg-card>summary .tg-more{grid-column:2;grid-row:1/span 4;align-self:center;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--t2);font-size:13px;font-weight:600}
+.phil-tg .tg-card>summary .tg-more .tg-chev{width:26px;height:26px;color:var(--t2)}
+.phil-tg .tg-more .tg-when-open{display:none}
+.phil-tg .tg-card[open] .tg-more .tg-when-open{display:inline}
+.phil-tg .tg-card[open] .tg-more .tg-when-closed{display:none}
+.phil-tg .tg-body{border-top:1px solid var(--line);padding:18px 20px 22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px}
+.phil-tg .tg-field{display:grid;grid-template-columns:28px minmax(0,1fr);gap:2px 10px;align-content:start}
+.phil-tg .tg-field.wide{grid-column:1/-1}
+.phil-tg .tg-field>svg{grid-row:span 2;margin-top:3px;color:var(--teal);width:22px;height:22px}
+.phil-tg .tg-field dt{font-weight:700;color:var(--navy);font-size:15px}
+.phil-tg .tg-field dd{font-size:15.5px;line-height:1.55}
+.phil-tg .tg-field dd ul{list-style:disc;padding-left:18px}
+.phil-tg .tg-field dd li+li{margin-top:3px}
+.phil-tg .tg-go{display:inline-flex;align-items:center;gap:6px;font-weight:700}
+
+.phil-tg .tg-foot{background:var(--navy);color:#CFE3EC;font-size:14.5px}
+.phil-tg .tg-foot .tg-wrap{padding-block:24px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.phil-tg .tg-foot a{color:#fff}
+
+@media (max-width:860px){
+  .phil-tg .tg-mtss-grid{grid-template-columns:minmax(0,1fr)}
+  .phil-tg .tg-pyr{max-width:360px}
+}
+@media (max-width:640px){
+  .phil-tg .tg-banner{padding:14px 16px}
+  .phil-tg .tg-logo img{height:54px}
+  .phil-tg .tg-back{font-size:13.5px}
+  .phil-tg{font-size:16px}
+  .phil-tg .tg-body{grid-template-columns:minmax(0,1fr)}
+  .phil-tg .tg-card>summary{grid-template-columns:minmax(0,1fr) 30px;padding:16px}
+  .phil-tg .tg-more .tg-lbl{display:none}
+  .phil-tg .tg-tbody{padding-left:16px}
+  .phil-tg .tg-bar{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){.phil-tg *{transition:none!important}}
+
+/* Print: every training, fully expanded, no controls */
+/* ===== ONE-PAGE PRINT INFOGRAPHIC (.tg-sheet) =====
+   Screen: hidden. Print: the only thing that prints. Edit its content in the "PRINT INFOGRAPHIC" block in the HTML. */
+.phil-tg .tg-sheet{display:none}
+.phil-tg .tg-sheet{color:var(--ink);font-size:10pt;line-height:1.35}
+.phil-tg .sh-head{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:3px solid var(--navy);padding-bottom:8pt}
+.phil-tg .sh-head img{height:44px;width:auto}
+.phil-tg .sh-hub{font-size:9.5pt;color:var(--muted);text-align:right}
+.phil-tg .sh-hub strong{display:block;color:var(--navy);font-size:10.5pt}
+.phil-tg .sh-title{font-size:20pt;line-height:1.1;color:var(--navy);margin:8pt 0 3pt;font-weight:700}
+.phil-tg .sh-intro{font-size:10pt;color:var(--ink);max-width:none;margin-bottom:6pt}
+.phil-tg .sh-top{display:grid;grid-template-columns:1.8in 1fr;gap:14pt;align-items:center;margin-bottom:6pt}
+.phil-tg .sh-top svg{width:100%;height:auto;display:block}
+.phil-tg .sh-pyr text{fill:#fff;font-family:inherit;font-weight:700}
+.phil-tg .sh-tiers{display:grid;gap:4pt}
+.phil-tg .sh-tier{border-left:5px solid var(--c);background:var(--bg);padding:5pt 9pt;border-radius:4pt}
+.phil-tg .sh-tier b{color:var(--tx)}
+.phil-tg .sh-tier[data-t="1"]{--c:var(--green);--bg:var(--t1-bg);--tx:var(--t1)}
+.phil-tg .sh-tier[data-t="2"]{--c:var(--teal);--bg:var(--t2-bg);--tx:var(--t2)}
+.phil-tg .sh-tier[data-t="3"]{--c:var(--navy);--bg:var(--t3-bg);--tx:var(--t3)}
+.phil-tg .sh-note{font-size:9pt;color:var(--muted);margin-top:2pt}
+.phil-tg .sh-h2{font-size:13pt;color:var(--navy);margin:6pt 0 5pt;font-weight:700}
+.phil-tg .sh-table{width:100%;border-collapse:collapse;font-size:9pt;line-height:1.3}
+.phil-tg .sh-table th{background:var(--navy);color:#fff;text-align:left;padding:4pt 5pt;font-weight:700;vertical-align:bottom}
+.phil-tg .sh-table th.t{text-align:center;width:0.42in;white-space:nowrap}
+.phil-tg .sh-table th.t1{background:var(--t1)}.phil-tg .sh-table th.t2{background:var(--t2)}.phil-tg .sh-table th.t3{background:var(--t3)}
+.phil-tg .sh-table td{border-bottom:1px solid var(--line);padding:4pt 5pt;vertical-align:top}
+.phil-tg .sh-table tr:nth-child(even) td{background:#F7F9FB}
+.phil-tg .sh-table td.t{text-align:center;font-size:12pt;font-weight:700;color:var(--navy);vertical-align:middle}
+.phil-tg .sh-table td.name{font-weight:700;color:var(--navy);width:1.4in}
+.phil-tg .sh-foot{margin-top:8pt;display:flex;justify-content:space-between;gap:16px;align-items:flex-end;border-top:1px solid var(--line);padding-top:8pt;font-size:9pt;color:var(--muted)}
+.phil-tg .sh-foot strong{color:var(--navy);font-size:10pt;display:block}
+.phil-tg .sh-foot a{color:var(--t2);font-weight:700;word-break:break-all}
+
+@page{size:letter;margin:0.5in}
+@media print{
+  html,body{background:#fff}
+  .phil-tg{background:#fff}
+  .phil-tg>*:not(.tg-sheet):not(svg){display:none!important}
+  .phil-tg .tg-sheet{display:block!important}
+  .phil-tg .tg-sheet *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .phil-tg .sh-table tr{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== PHIL TRAINING GUIDE: START ==================== -->
+<!-- Standalone page. All styles are scoped to .phil-tg, so this block can also be embedded elsewhere if needed. -->
+<div class="phil-tg" id="phil-training-guide">
+
+  <!-- Icon library (drawn once, reused with <use href="#tg-i-...">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="tg-i-school" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M10 21v-5h4v5M12 5V2h3"/></symbol>
+    <symbol id="tg-i-group" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><circle cx="5" cy="10" r="2.3"/><circle cx="19" cy="10" r="2.3"/><path d="M6.5 20a5.5 5.5 0 0 1 11 0M1.5 19a4 4 0 0 1 5-3.6M22.5 19a4 4 0 0 0-5-3.6"/></symbol>
+    <symbol id="tg-i-care" viewBox="0 0 24 24"><path d="M12 13.5c-3-2.2-4.6-3.9-4.6-5.7A2.4 2.4 0 0 1 12 6.6a2.4 2.4 0 0 1 4.6 1.2c0 1.8-1.6 3.5-4.6 5.7z"/><path d="M2 14l4 6h7l5-4a1.6 1.6 0 0 0-2-2.4l-3 2H9M2 14l3-1.5 4 2.3"/></symbol>
+    <symbol id="tg-i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="tg-i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="tg-i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
+    <symbol id="tg-i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2a5 5 0 0 1 6 4.8"/></symbol>
+    <symbol id="tg-i-steps" viewBox="0 0 24 24"><path d="M4 20h5v-5h5v-5h6M17 7l3 3-3 3"/></symbol>
+    <symbol id="tg-i-format" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+    <symbol id="tg-i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.4"/></symbol>
+    <symbol id="tg-i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8z"/></symbol>
+    <symbol id="tg-i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="tg-i-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
+    <symbol id="tg-i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+    <symbol id="tg-i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.1"/></symbol>
+    <symbol id="tg-i-print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/></symbol>
+    <symbol id="tg-i-expand" viewBox="0 0 24 24"><path d="M7 9l5-5 5 5M7 15l5 5 5-5"/></symbol>
+    <symbol id="tg-i-collapse" viewBox="0 0 24 24"><path d="M7 4l5 5 5-5M7 20l5-5 5 5"/></symbol>
+  </svg>
+
+  <!-- ===== PHIL SITE BANNER (shared across PHIL interactive resources) ===== -->
+  <div class="tg-banner" role="banner">
+    <div class="tg-banner-in">
+      <a class="tg-logo" href="https://pophealthinnovationlab.org/"><img src="assets/phil-logo.webp" width="238" height="66" alt="Population Health Innovation Lab, a program of the Public Health Institute. Go to the PHIL website."></a>
+      <a class="tg-back" href="https://pophealthinnovationlab.org/northern-aces-collaborative/rural-resilience-innovation-hub/"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-back"/></svg>Back to Rural Resilience Innovation Hub</a>
+    </div>
+  </div>
+
+  <header class="tg-head">
+    <div class="tg-wrap">
+      <p class="tg-brand"><strong>Rural Resilience Innovation Hub</strong><span aria-hidden="true"></span>Population Health Innovation Lab (PHIL)</p>
+      <h1>CYBHI Behavioral Health Training Crosswalk</h1>
+      <p class="tg-intro">This guide helps school and community partners find mental health trainings that fit their role. Start with the three tiers of a Multi-Tiered System of Support (MTSS), then filter five trainings from the Children and Youth Behavioral Health Initiative (CYBHI) Training Crosswalk by tier and open any card for full details.</p>
+      <ul class="tg-facts">
+        <li>5 trainings</li>
+        <li>3 MTSS tiers</li>
+        <li>Source: CYBHI Training Crosswalk, November 3, 2026</li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===================== MTSS INFOGRAPHIC ===================== -->
+  <section class="tg-mtss" aria-labelledby="tg-mtss-h">
+    <div class="tg-wrap">
+      <h2 class="tg-h2" id="tg-mtss-h">Mental Health Supports Within MTSS</h2>
+      <p class="tg-lede">Select a tier on the pyramid or in the list to see who it reaches and which trainings align with it.</p>
+
+      <div class="tg-mtss-grid">
+        <div>
+          <!-- Decorative pyramid; the tier panels to the right carry the same content for keyboard and screen reader users. -->
+          <svg class="tg-pyr" id="tg-pyr" viewBox="0 0 420 360" aria-hidden="true" focusable="false">
+            <g class="tg-layer" data-tier="3">
+              <path class="tg-shape" d="M210 10 L274.7 120 L145.3 120 Z" fill="#12365B"/>
+              <path d="M210 74c-12-8.6-18-15.4-18-22.4a8.2 8.2 0 0 1 18-3 8.2 8.2 0 0 1 18 3c0 7-6 13.8-18 22.4z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+              <text x="210" y="98" text-anchor="middle" font-size="16" font-weight="700">Tier 3</text>
+              <text x="210" y="114" text-anchor="middle" font-size="12.5">Intensive</text>
+            </g>
+            <g class="tg-layer" data-tier="2">
+              <path class="tg-shape" d="M142.4 125 L277.6 125 L342.4 235 L77.6 235 Z" fill="#377E8D"/>
+              <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round">
+                <circle cx="210" cy="145" r="7"/><path d="M196 174a14 14 0 0 1 28 0"/>
+                <circle cx="183" cy="152" r="5.5"/><path d="M172 176a11 11 0 0 1 17-9"/>
+                <circle cx="237" cy="152" r="5.5"/><path d="M248 176a11 11 0 0 0-17-9"/>
+              </g>
+              <text x="210" y="204" text-anchor="middle" font-size="18" font-weight="700">Tier 2</text>
+              <text x="210" y="223" text-anchor="middle" font-size="14">Targeted</text>
+            </g>
+            <g class="tg-layer" data-tier="1">
+              <path class="tg-shape" d="M74.7 240 L345.3 240 L410 350 L10 350 Z" fill="#039862"/>
+              <g fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M180 270 L210 252 L240 270"/><path d="M186 268 V298 H234 V268"/><path d="M204 298 V285 H216 V298"/>
+                <path d="M210 252 V243 H219"/><circle cx="195" cy="279" r="0.5"/><circle cx="225" cy="279" r="0.5"/>
+              </g>
+              <text x="210" y="322" text-anchor="middle" font-size="19" font-weight="700">Tier 1</text>
+              <text x="210" y="341" text-anchor="middle" font-size="14.5">Universal</text>
+            </g>
+          </svg>
+          <p class="tg-link-note"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-link"/></svg>Supports increase in intensity while remaining connected across all tiers.</p>
+        </div>
+
+        <div class="tg-tiers">
+          <!-- TIER 3 -->
+          <details class="tg-tier" data-tier="3" name="tg-tier">
+            <summary>
+              <span class="tg-ticon" aria-hidden="true"><svg class="tg-i"><use href="#tg-i-care"/></svg></span>
+              <span class="tg-tname">Tier 3: Intensive</span>
+              <span class="tg-tdesc">Individualized clinical services, crisis response, and coordinated care.</span>
+              <svg class="tg-i tg-chev" aria-hidden="true"><use href="#tg-i-chev"/></svg>
+            </summary>
+            <div class="tg-tbody">
+              <p><span class="tg-k">Who it reaches:</span> a smaller number of students with intensive needs, supported through individualized plans and coordination across school, family, and community providers.</p>
+              <p><span class="tg-k">Aligned trainings (1):</span></p>
+              <ul><li>Cal-MAP School-Based Project ECHO</li></ul>
+              <p><button type="button" class="tg-abtn tg-tgo" data-goto="3">View Tier 3 trainings</button></p>
+            </div>
+          </details>
+          <!-- TIER 2 -->
+          <details class="tg-tier" data-tier="2" name="tg-tier">
+            <summary>
+              <span class="tg-ticon" aria-hidden="true"><svg class="tg-i"><use href="#tg-i-group"/></svg></span>
+              <span class="tg-tname">Tier 2: Targeted</span>
+              <span class="tg-tdesc">Early intervention, small groups, check-ins, and skill-building supports.</span>
+              <svg class="tg-i tg-chev" aria-hidden="true"><use href="#tg-i-chev"/></svg>
+            </summary>
+            <div class="tg-tbody">
+              <p><span class="tg-k">Who it reaches:</span> students who benefit from additional support beyond Tier 1, offered early and in addition to schoolwide supports.</p>
+              <p><span class="tg-k">Aligned trainings (4):</span></p>
+              <ul><li>Cal-MAP School-Based Project ECHO</li><li>Open Doors</li><li>Safe Spaces</li><li>Single Session Consultation (UCSF)</li></ul>
+              <p><button type="button" class="tg-abtn tg-tgo" data-goto="2">View Tier 2 trainings</button></p>
+            </div>
+          </details>
+          <!-- TIER 1 -->
+          <details class="tg-tier" data-tier="1" name="tg-tier">
+            <summary>
+              <span class="tg-ticon" aria-hidden="true"><svg class="tg-i"><use href="#tg-i-school"/></svg></span>
+              <span class="tg-tname">Tier 1: Universal</span>
+              <span class="tg-tdesc">Schoolwide belonging, social and emotional learning (SEL), positive climate, prevention, and mental health literacy.</span>
+              <svg class="tg-i tg-chev" aria-hidden="true"><use href="#tg-i-chev"/></svg>
+            </summary>
+            <div class="tg-tbody">
+              <p><span class="tg-k">Who it reaches:</span> every student, through the everyday practices, relationships, and climate of the whole school.</p>
+              <p><span class="tg-k">Aligned trainings (5):</span> all five trainings in this guide build Tier 1 supports.</p>
+              <p><button type="button" class="tg-abtn tg-tgo" data-goto="1">View Tier 1 trainings</button></p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <details class="tg-about">
+        <summary><svg class="tg-i" aria-hidden="true" style="color:var(--teal)"><use href="#tg-i-info"/></svg>About MTSS and how to read tier tags<svg class="tg-i tg-chev" aria-hidden="true"><use href="#tg-i-chev"/></svg></summary>
+        <div class="tg-about-body">
+          <div>
+            <h3>What MTSS is</h3>
+            <p>A Multi-Tiered System of Support (MTSS) is a framework schools use to organize academic, behavioral, and mental health supports so each student receives the level of support they need, when they need it.</p>
+          </div>
+          <div>
+            <h3>How the tiers connect</h3>
+            <p>Tier 1 supports reach every student and remain in place for students who also receive Tier 2 or Tier 3 supports. Supports increase in intensity while remaining connected across all tiers.</p>
+          </div>
+          <div>
+            <h3>How to read tier tags</h3>
+            <p>A tier tag shows which levels of student support a training strengthens. To find the right fit, use each training's intended audience and prerequisites, listed inside each card.</p>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===================== TRAINING CROSSWALK ===================== -->
+  <section class="tg-cross" aria-labelledby="tg-cross-h">
+    <div class="tg-wrap">
+      <h2 class="tg-h2" id="tg-cross-h" tabindex="-1">Training crosswalk</h2>
+      <p class="tg-lede">Filter by tier, then open a card to see focus, audience, format, cost, and credits.</p>
+
+      <div class="tg-bar">
+        <div class="tg-filters" role="group" aria-label="Filter trainings by MTSS tier">
+          <button type="button" class="tg-fbtn" data-filter="all" aria-pressed="true">All trainings <span class="tg-count">(5)</span></button>
+          <button type="button" class="tg-fbtn" data-filter="1" aria-pressed="false"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-school"/></svg>Tier 1 <span class="tg-count">(5)</span></button>
+          <button type="button" class="tg-fbtn" data-filter="2" aria-pressed="false"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-group"/></svg>Tier 2 <span class="tg-count">(4)</span></button>
+          <button type="button" class="tg-fbtn" data-filter="3" aria-pressed="false"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-care"/></svg>Tier 3 <span class="tg-count">(1)</span></button>
+        </div>
+        <div class="tg-actions">
+          <button type="button" class="tg-abtn" id="tg-expand"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-expand"/></svg>Expand all</button>
+          <button type="button" class="tg-abtn" id="tg-collapse"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-collapse"/></svg>Collapse all</button>
+          <button type="button" class="tg-abtn" id="tg-print"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-print"/></svg>Print one-page guide</button>
+        </div>
+      </div>
+      <p class="tg-status" id="tg-status" role="status" aria-live="polite">Showing all 5 trainings.</p>
+
+      <!--
+        HOW TO EDIT A TRAINING CARD
+        - data-tiers lists the tiers, separated by spaces (for example "1 2").
+        - Keep the tier badges in the summary matching data-tiers.
+        - Each field is a <div class="tg-field">. Delete a field to hide it.
+        - The "Explore Training Resources" link uses the partner link listed on PHIL's RRIH pages (CYBHI Partner Resources).
+      -->
+      <ul class="tg-cards" id="tg-cards">
+
+        <!-- ========== TRAINING: Cal-MAP School-Based Project ECHO ========== -->
+        <li data-tiers="1 2 3">
+          <details class="tg-card">
+            <summary>
+              <span class="tg-name">Cal-MAP School-Based Project ECHO</span>
+              <span class="tg-badges"><span class="tg-sr">MTSS tiers:</span>
+                <span class="tg-badge t1"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-school"/></svg>Tier 1</span>
+                <span class="tg-badge t2"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-group"/></svg>Tier 2</span>
+                <span class="tg-badge t3"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-care"/></svg>Tier 3</span>
+              </span>
+              <span class="tg-short">Monthly expert-led, case-based learning on school-based behavioral health topics, with hub-and-spoke mentoring.</span>
+              <span class="tg-dur"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-clock"/></svg>60 minutes, monthly, ongoing</span>
+              <span class="tg-more" aria-hidden="true"><svg class="tg-i tg-chev"><use href="#tg-i-chev"/></svg><span class="tg-lbl tg-when-closed">Details</span><span class="tg-lbl tg-when-open">Close</span></span>
+            </summary>
+            <dl class="tg-body">
+              <div class="tg-field wide"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-target"/></svg><dt>Primary focus</dt>
+                <dd>Ongoing case-based practice: monthly expert-led sessions on school-based behavioral health topics; hub-and-spoke mentoring; burnout reduction.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-people"/></svg><dt>Intended audience</dt>
+                <dd>School-based behavioral health professionals, school-based health center staff, providers, and educators.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-format"/></svg><dt>Length and format</dt>
+                <dd>60 minutes, live virtual, monthly, ongoing; recordings available.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-tag"/></svg><dt>Cost and professional credits</dt>
+                <dd>Free; Continuing Education Unit (CEU) and Continuing Medical Education (CME) credit. Participants may present their own cases.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-star"/></svg><dt>Additional benefits</dt>
+                <dd>Potential CEUs for coaches and other professions.</dd></div>
+            </dl>
+            <div class="tg-cta">
+              <a class="tg-cta-btn" href="https://cal-map.org/s/trainings/Project-ECHO/school-based-echo?language=en_US">Explore Training Resources<span class="tg-sr"> for Cal-MAP School-Based Project ECHO</span><svg class="tg-i" aria-hidden="true"><use href="#tg-i-arrow"/></svg></a>
+              <p>Visit the training partner's page for registration, schedules, and the latest training details.</p>
+            </div>
+          </details>
+        </li>
+
+        <!-- ========== TRAINING: Open Doors ========== -->
+        <li data-tiers="1 2">
+          <details class="tg-card">
+            <summary>
+              <span class="tg-name">Open Doors</span>
+              <span class="tg-badges"><span class="tg-sr">MTSS tiers:</span>
+                <span class="tg-badge t1"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-school"/></svg>Tier 1</span>
+                <span class="tg-badge t2"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-group"/></svg>Tier 2</span>
+              </span>
+              <span class="tg-short">Relational strategies for youth-serving adults to engage youth with substance use and other behavioral health concerns.</span>
+              <span class="tg-dur"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-clock"/></svg>2.5 hours online plus 8 hours live</span>
+              <span class="tg-more" aria-hidden="true"><svg class="tg-i tg-chev"><use href="#tg-i-chev"/></svg><span class="tg-lbl tg-when-closed">Details</span><span class="tg-lbl tg-when-open">Close</span></span>
+            </summary>
+            <dl class="tg-body">
+              <div class="tg-field wide"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-target"/></svg><dt>Primary focus</dt>
+                <dd>Engage youth with complex substance use and other behavioral health concerns. Relational strategies to reduce harm, increase access to care, and support referrals. Grounded in Restorative Justice, Harm Reduction, and Cultural Humility.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-people"/></svg><dt>Intended audience</dt>
+                <dd>All youth-serving adults who work with youth ages 12 to 26, with an emphasis on supporting systems-impacted youth.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-steps"/></svg><dt>Prerequisites or helpful prior training</dt>
+                <dd>No prior behavioral health training required.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-format"/></svg><dt>Length and format</dt>
+                <dd><ul><li>2.5 hours of online self-paced groundwork plus an 8-hour live training (7 modules), in person or virtual.</li><li>Community Facilitator Training Program, open for applications.</li><li>Optional post-training consultation and booster sessions.</li></ul></dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-tag"/></svg><dt>Cost and professional credits</dt>
+                <dd>Free Core Training and Community Facilitator Program.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-star"/></svg><dt>Additional benefits</dt>
+                <dd>CEUs are available for Short-Term Residential Therapeutic Program (STRTP) and Group Home Administrators, and for Board of Behavioral Sciences (BBS) licensed providers.</dd></div>
+            </dl>
+            <div class="tg-cta">
+              <a class="tg-cta-btn" href="https://opendoorstraining.org/">Explore Training Resources<span class="tg-sr"> for Open Doors</span><svg class="tg-i" aria-hidden="true"><use href="#tg-i-arrow"/></svg></a>
+              <p>Visit the training partner's page for registration, schedules, and the latest training details.</p>
+            </div>
+          </details>
+        </li>
+
+        <!-- ========== TRAINING: Recognize, Respond, Connect (RRC) ========== -->
+        <li data-tiers="1">
+          <details class="tg-card">
+            <summary>
+              <span class="tg-name">Recognize, Respond, Connect (RRC)</span>
+              <span class="tg-badges"><span class="tg-sr">MTSS tier:</span>
+                <span class="tg-badge t1"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-school"/></svg>Tier 1</span>
+              </span>
+              <span class="tg-short">A universal foundation in trusted-adult skills for school staff: recognizing distress, responding, and referring students to support.</span>
+              <span class="tg-dur"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-clock"/></svg>About 50 minutes, online, self-paced</span>
+              <span class="tg-more" aria-hidden="true"><svg class="tg-i tg-chev"><use href="#tg-i-chev"/></svg><span class="tg-lbl tg-when-closed">Details</span><span class="tg-lbl tg-when-open">Close</span></span>
+            </summary>
+            <dl class="tg-body">
+              <div class="tg-field wide"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-target"/></svg><dt>Primary focus</dt>
+                <dd>Universal foundation: trusted-adult skills, an overview of Adverse Childhood Experiences (ACEs), recognizing distress, responding, and referring.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-people"/></svg><dt>Intended audience</dt>
+                <dd>All school staff (grades 7 to 12) supporting student behavioral health.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-steps"/></svg><dt>Prerequisites or helpful prior training</dt>
+                <dd>No prior training or experience expected.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-format"/></svg><dt>Length and format</dt>
+                <dd>About 50 minutes, online, self-paced. Offered in English.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-tag"/></svg><dt>Cost and professional credits</dt>
+                <dd>Free; CME/CE credit. Aligned with California Education Code §49428.2(c).</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-star"/></svg><dt>Additional benefits</dt>
+                <dd>Aligns with Senate Bill (SB) 153.</dd></div>
+            </dl>
+            <div class="tg-cta">
+              <a class="tg-cta-btn" href="https://training.acesaware.org/rrc">Explore Training Resources<span class="tg-sr"> for Recognize, Respond, Connect (RRC)</span><svg class="tg-i" aria-hidden="true"><use href="#tg-i-arrow"/></svg></a>
+              <p>Visit the training partner's page for registration, schedules, and the latest training details.</p>
+            </div>
+          </details>
+        </li>
+
+        <!-- ========== TRAINING: Safe Spaces ========== -->
+        <li data-tiers="1 2">
+          <details class="tg-card">
+            <summary>
+              <span class="tg-name">Safe Spaces</span>
+              <span class="tg-badges"><span class="tg-sr">MTSS tiers:</span>
+                <span class="tg-badge t1"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-school"/></svg>Tier 1</span>
+                <span class="tg-badge t2"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-group"/></svg>Tier 2</span>
+              </span>
+              <span class="tg-short">Trauma-informed practice for adults who work with children and youth: emotional safety, cultural responsiveness, trust-building, and linking to resources.</span>
+              <span class="tg-dur"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-clock"/></svg>About 2 hours, online, self-paced</span>
+              <span class="tg-more" aria-hidden="true"><svg class="tg-i tg-chev"><use href="#tg-i-chev"/></svg><span class="tg-lbl tg-when-closed">Details</span><span class="tg-lbl tg-when-open">Close</span></span>
+            </summary>
+            <dl class="tg-body">
+              <div class="tg-field wide"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-target"/></svg><dt>Primary focus</dt>
+                <dd>Trauma-informed practice: emotional safety, cultural responsiveness, trust-building, and linking to resources; ACEs.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-people"/></svg><dt>Intended audience</dt>
+                <dd>Educators, school staff, childcare staff, community leaders, and adult allies. Best for those who have taken RRC or entered the workforce with additional training (for example, a Pupil Personnel Services (PPS) credential).</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-steps"/></svg><dt>Prerequisites or helpful prior training</dt>
+                <dd>Individuals who work in grades 7 to 12 may benefit from taking RRC first, depending on their role, experience, and preparation or training. Safe Spaces is designed to be introductory and accessible for people whose work involves direct engagement with children and/or youth.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-format"/></svg><dt>Length and format</dt>
+                <dd><ul><li>About 2 hours, online, self-paced.</li><li>Train-the-Trainer option for designated facilitators.</li><li>Where a certified trainer is available locally, may be offered live and in person, 2 to 4 hours.</li></ul></dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-tag"/></svg><dt>Cost and professional credits</dt>
+                <dd>Free. Credit amount: 6.0. Credits available: American Medical Association (AMA) PRA Category 1 Credit™; American Academy of Physician Associates (AAPA); American Psychological Association (APA); American Nurses Credentialing Center (ANCC); Association of Social Work Boards (ASWB); American Board of Internal Medicine Maintenance of Certification (ABIM-MOC II); American Board of Pediatrics Maintenance of Certification (ABP-MOC).<br><a href="https://allyance-lms-aces-hosting.s3.amazonaws.com/ADA-Professional-Credit-Document_Safe-Spaces-Foundations-of-Trauma-Informed-Practice-for-Educational-and-Care-Settings_a11y.pdf">Professional credit information (PDF)</a></dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-star"/></svg><dt>Additional benefits</dt>
+                <dd>Train-the-Trainer includes consultation, a trainer network, and updated materials.</dd></div>
+            </dl>
+            <div class="tg-cta">
+              <a class="tg-cta-btn" href="https://training.acesaware.org/safespaces">Explore Training Resources<span class="tg-sr"> for Safe Spaces</span><svg class="tg-i" aria-hidden="true"><use href="#tg-i-arrow"/></svg></a>
+              <p>Visit the training partner's page for registration, schedules, and the latest training details.</p>
+            </div>
+          </details>
+        </li>
+
+        <!-- ========== TRAINING: Single Session Consultation (UCSF) ========== -->
+        <li data-tiers="1 2">
+          <details class="tg-card">
+            <summary>
+              <span class="tg-name">Single Session Consultation (UCSF)</span>
+              <span class="tg-badges"><span class="tg-sr">MTSS tiers:</span>
+                <span class="tg-badge t1"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-school"/></svg>Tier 1</span>
+                <span class="tg-badge t2"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-group"/></svg>Tier 2</span>
+              </span>
+              <span class="tg-short">A brief, strengths-based intervention: youth-driven goal setting and collaborative problem-solving within a single encounter.</span>
+              <span class="tg-dur"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-clock"/></svg>Flexible; facilitated training typically 2 to 3 hours</span>
+              <span class="tg-more" aria-hidden="true"><svg class="tg-i tg-chev"><use href="#tg-i-chev"/></svg><span class="tg-lbl tg-when-closed">Details</span><span class="tg-lbl tg-when-open">Close</span></span>
+            </summary>
+            <dl class="tg-body">
+              <div class="tg-field wide"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-target"/></svg><dt>Primary focus</dt>
+                <dd>Brief, strengths-based intervention: youth-driven goal setting and collaborative problem-solving within a single encounter. Supports youth in identifying a personally meaningful concern and developing an actionable next step.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-people"/></svg><dt>Intended audience</dt>
+                <dd>Youth-serving professionals and other adults who work directly with children, adolescents, and/or their caregivers.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-steps"/></svg><dt>Prerequisites or helpful prior training</dt>
+                <dd>No prior mental health training required.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-format"/></svg><dt>Length and format</dt>
+                <dd><ul><li>Free online self-paced training.</li><li>Facilitated in-person or virtual training with guided practice, typically 2 to 3 hours depending on audience.</li></ul></dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-tag"/></svg><dt>Cost and professional credits</dt>
+                <dd>Free online training; facilitated training available through UCSF.</dd></div>
+              <div class="tg-field"><svg class="tg-i" aria-hidden="true"><use href="#tg-i-star"/></svg><dt>Additional benefits</dt>
+                <dd>Brief and flexible; can be integrated into existing youth-serving settings and used across a range of presenting concerns. Aligns with a multi-payer fee schedule billable service.</dd></div>
+            </dl>
+            <div class="tg-cta">
+              <a class="tg-cta-btn" href="https://cal-map.org/s/?language=en_US">Learn More<span class="tg-sr"> about Single Session Consultation (UCSF)</span><svg class="tg-i" aria-hidden="true"><use href="#tg-i-arrow"/></svg></a>
+              <p>Visit the training partner's page for registration, schedules, and the latest training details.</p>
+            </div>
+          </details>
+        </li>
+
+
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== PRINT INFOGRAPHIC =====================
+       Prints instead of the interactive page (one Letter page). Keep it in step with the training cards above. -->
+  <section class="tg-sheet" aria-hidden="true">
+    <div class="sh-head">
+      <img src="assets/phil-logo.webp" alt="Population Health Innovation Lab, a program of the Public Health Institute">
+      <p class="sh-hub"><strong>Rural Resilience Innovation Hub</strong>Northern ACEs Collaborative</p>
+    </div>
+    <h1 class="sh-title">CYBHI Behavioral Health Training Crosswalk</h1>
+    <p class="sh-intro">Five trainings from the Children and Youth Behavioral Health Initiative (CYBHI) Training Crosswalk, organized by the tiers of a Multi-Tiered System of Support (MTSS).</p>
+    <div class="sh-top">
+      <svg class="sh-pyr" viewBox="0 0 420 360" aria-hidden="true" focusable="false">
+            <g data-tier="3">
+              <path d="M210 10 L274.7 120 L145.3 120 Z" fill="#12365B"/>
+              <path d="M210 74c-12-8.6-18-15.4-18-22.4a8.2 8.2 0 0 1 18-3 8.2 8.2 0 0 1 18 3c0 7-6 13.8-18 22.4z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+              <text x="210" y="98" text-anchor="middle" font-size="16" font-weight="700">Tier 3</text>
+              <text x="210" y="114" text-anchor="middle" font-size="12.5">Intensive</text>
+            </g>
+            <g data-tier="2">
+              <path d="M142.4 125 L277.6 125 L342.4 235 L77.6 235 Z" fill="#377E8D"/>
+              <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round">
+                <circle cx="210" cy="145" r="7"/><path d="M196 174a14 14 0 0 1 28 0"/>
+                <circle cx="183" cy="152" r="5.5"/><path d="M172 176a11 11 0 0 1 17-9"/>
+                <circle cx="237" cy="152" r="5.5"/><path d="M248 176a11 11 0 0 0-17-9"/>
+              </g>
+              <text x="210" y="204" text-anchor="middle" font-size="18" font-weight="700">Tier 2</text>
+              <text x="210" y="223" text-anchor="middle" font-size="14">Targeted</text>
+            </g>
+            <g data-tier="1">
+              <path d="M74.7 240 L345.3 240 L410 350 L10 350 Z" fill="#039862"/>
+              <g fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M180 270 L210 252 L240 270"/><path d="M186 268 V298 H234 V268"/><path d="M204 298 V285 H216 V298"/>
+                <path d="M210 252 V243 H219"/><circle cx="195" cy="279" r="0.5"/><circle cx="225" cy="279" r="0.5"/>
+              </g>
+              <text x="210" y="322" text-anchor="middle" font-size="19" font-weight="700">Tier 1</text>
+              <text x="210" y="341" text-anchor="middle" font-size="14.5">Universal</text>
+            </g>
+          </svg>
+      <div class="sh-tiers">
+        <p class="sh-tier" data-t="3"><b>Tier 3: Intensive.</b> Individualized clinical services, crisis response, and coordinated care.</p>
+        <p class="sh-tier" data-t="2"><b>Tier 2: Targeted.</b> Early intervention, small groups, check-ins, and skill-building supports.</p>
+        <p class="sh-tier" data-t="1"><b>Tier 1: Universal.</b> Schoolwide belonging, social and emotional learning (SEL), positive climate, prevention, and mental health literacy.</p>
+        <p class="sh-note">Supports increase in intensity while remaining connected across all tiers. A tier mark shows which levels of student support a training strengthens.</p>
+      </div>
+    </div>
+    <h2 class="sh-h2">Trainings at a glance</h2>
+    <table class="sh-table">
+      <thead><tr><th>Training</th><th class="t t1">Tier 1</th><th class="t t2">Tier 2</th><th class="t t3">Tier 3</th><th>Length and format</th><th>Cost and credits</th><th>Who it is for</th></tr></thead>
+      <tbody>
+          <tr><td class="name">Cal-MAP School-Based Project ECHO</td><td class="t"><span aria-hidden="true">&#10003;</span><span class="tg-sr">Yes</span></td><td class="t"><span aria-hidden="true">&#10003;</span><span class="tg-sr">Yes</span></td><td class="t"><span aria-hidden="true">&#10003;</span><span class="tg-sr">Yes</span></td><td>60 minutes, monthly; live virtual</td><td>Free; CEU and CME credit</td><td>School-based behavioral health professionals, school-based health center staff, providers, and educators</td></tr>
+          <tr><td class="name">Open Doors</td><td class="t"><span aria-hidden="true">&#10003;</span><span class="tg-sr">Yes</span></td><td class="t"><span aria-hidden="true">&#10003;</span><span class="tg-sr">Yes</span></td><td class="t"></td><td>2.5 hours online plus 8 hours live</td><td>Free</td><td>Youth-serving adults who work with youth ages 12 to 26</td></tr>
+          <tr><td class="name">Recognize, Respond, Connect (RRC)</td><td class="t"><span aria-hidden="true">&#10003;</span><span class="tg-sr">Yes</span></td><td class="t"></td><td class="t"></td><td>About 50 minutes; online, self-paced</td><td>Free; CME/CE credit</td><td>All school staff (grades 7 to 12)</td></tr>
+          <tr><td class="name">Safe Spaces</td><td class="t"><span aria-hidden="true">&#10003;</span><span class="tg-sr">Yes</span></td><td class="t"><span aria-hidden="true">&#10003;</span><span class="tg-sr">Yes</span></td><td class="t"></td><td>About 2 hours; online, self-paced</td><td>Free; 6.0 credits</td><td>Educators, school and childcare staff, community leaders, and adult allies</td></tr>
+          <tr><td class="name">Single Session Consultation (UCSF)</td><td class="t"><span aria-hidden="true">&#10003;</span><span class="tg-sr">Yes</span></td><td class="t"><span aria-hidden="true">&#10003;</span><span class="tg-sr">Yes</span></td><td class="t"></td><td>Online, self-paced; or facilitated, typically 2 to 3 hours</td><td>Free online training</td><td>Youth-serving professionals and adults who work with children, adolescents, and caregivers</td></tr>
+      </tbody>
+    </table>
+    <div class="sh-foot">
+      <p><strong>Find full details, prerequisites, and registration</strong><a href="https://pophealthinnovationlab.org/northern-aces-collaborative/rural-resilience-innovation-hub/">pophealthinnovationlab.org/northern-aces-collaborative/rural-resilience-innovation-hub</a></p>
+      <p>Source: CYBHI Training Crosswalk, November 3, 2026.<br>Population Health Innovation Lab (PHIL), a program of the Public Health Institute.</p>
+    </div>
+  </section>
+
+  <footer class="tg-foot">
+    <div class="tg-wrap">
+      <p>Rural Resilience Innovation Hub, Northern ACEs Collaborative. Population Health Innovation Lab (PHIL), a program of the Public Health Institute.</p>
+      <p><a href="https://pophealthinnovationlab.org/northern-aces-collaborative/rural-resilience-innovation-hub/">Visit the Rural Resilience Innovation Hub</a></p>
+    </div>
+  </footer>
+
+<script>
+/* PHIL Training Guide: interactivity. Content works without this script; it adds filtering, expand/collapse, pyramid linking, and print. */
+(function(){
+  var root=document.getElementById('phil-training-guide'); if(!root) return;
+  var $$=function(s){return Array.prototype.slice.call(root.querySelectorAll(s));};
+  var items=$$('#tg-cards > li'), fbtns=$$('.tg-fbtn'), status=root.querySelector('#tg-status');
+  var pyr=root.querySelector('#tg-pyr'), tiers=$$('.tg-tier');
+  var current='all';
+
+  function setFilter(f){
+    current=f; var n=0;
+    items.forEach(function(li){
+      var show=f==='all'||(' '+li.getAttribute('data-tiers')+' ').indexOf(' '+f+' ')>-1;
+      li.classList.toggle('is-hidden',!show); if(show) n++;
+    });
+    fbtns.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-filter')===f));});
+    status.textContent=f==='all'?'Showing all '+n+' trainings.':'Showing '+n+' of '+items.length+' trainings aligned with Tier '+f+'.';
+  }
+  fbtns.forEach(function(b){b.addEventListener('click',function(){setFilter(b.getAttribute('data-filter'));});});
+
+  function visibleCards(){return items.filter(function(li){return !li.classList.contains('is-hidden');}).map(function(li){return li.querySelector('details');});}
+  root.querySelector('#tg-expand').addEventListener('click',function(){visibleCards().forEach(function(d){d.open=true;});status.textContent='All shown trainings expanded.';});
+  root.querySelector('#tg-collapse').addEventListener('click',function(){visibleCards().forEach(function(d){d.open=false;});status.textContent='All shown trainings collapsed.';});
+
+  /* Pyramid and tier panels stay in sync */
+  function syncPyr(){
+    var open=tiers.filter(function(d){return d.open;})[0];
+    if(open) pyr.setAttribute('data-active',open.getAttribute('data-tier')); else pyr.removeAttribute('data-active');
+  }
+  tiers.forEach(function(d){
+    d.addEventListener('toggle',function(){
+      if(d.open) tiers.forEach(function(o){if(o!==d&&o.open) o.open=false;});
+      syncPyr();
+    });
+  });
+  $$('.tg-layer').forEach(function(g){
+    g.addEventListener('click',function(){
+      var t=g.getAttribute('data-tier'), d=root.querySelector('.tg-tier[data-tier="'+t+'"]');
+      d.open=!d.open; if(d.open) d.querySelector('summary').focus({preventScroll:true});
+    });
+  });
+  $$('[data-goto]').forEach(function(b){
+    b.addEventListener('click',function(){
+      setFilter(b.getAttribute('data-goto'));
+      var h=root.querySelector('#tg-cross-h');
+      h.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+      h.focus({preventScroll:true});
+    });
+  });
+
+  /* Print: open every card, restore afterwards */
+  var saved=[];
+  function beforePrint(){}
+  function afterPrint(){}
+  window.addEventListener('beforeprint',beforePrint);
+  window.addEventListener('afterprint',afterPrint);
+  /* Print guide.
+     On a normal web page this opens the browser's print dialog.
+     Where the page runs in a viewer that blocks printing, it saves a print-ready copy of the guide
+     (a one-page infographic) that opens straight to the print dialog. */
+  var dl=null;
+  try{ if(window.claude&&window.claude.use) window.claude.use('downloads').then(function(d){dl=d;},function(){}); }catch(e){}
+  var printed=false;
+  window.addEventListener('beforeprint',function(){printed=true;});
+  function blobToDataURL(b){return new Promise(function(res,rej){var f=new FileReader();f.onload=function(){res(f.result);};f.onerror=rej;f.readAsDataURL(b);});}
+  async function buildPrintable(){
+    var sheet=root.querySelector('.tg-sheet').cloneNode(true);
+    sheet.removeAttribute('aria-hidden');
+    var img=sheet.querySelector('.sh-head img');
+    if(img){ try{ img.setAttribute('src', await blobToDataURL(await (await fetch(root.querySelector('.tg-logo img').src)).blob())); }catch(e){ var t=document.createElement('strong'); t.textContent='Population Health Innovation Lab'; t.style.cssText='color:#12365B;font-size:16pt'; img.replaceWith(t); } }
+    var css=Array.prototype.map.call(document.querySelectorAll('style'),function(st){return st.outerHTML;}).join('\n');
+    var screenCss='<style>@media screen{body{background:#E8EDF3!important}.phil-tg{max-width:8.5in;margin:24px auto;padding:0.5in;box-shadow:0 4px 24px rgba(18,54,91,.15)}.phil-tg .tg-sheet{display:block!important}.tg-print-note{max-width:8.5in;margin:24px auto 0}}</style>';
+    var note='<p class="tg-print-note" style="font:15px/1.5 Arial,sans-serif;background:#E7F1F3;color:#12365B;padding:12px 16px;border-radius:8px">To print or save as PDF, use your browser’s Print command (Ctrl+P on Windows, Cmd+P on Mac).</p><style>@media print{.tg-print-note{display:none}}</style>';
+    return '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+document.title+'</title>'+css+screenCss+'</head><body>'+note+'<div class="phil-tg">'+sheet.outerHTML+'</div>'+
+      '<scr'+'ipt>window.addEventListener("load",function(){setTimeout(function(){window.print();},400);});</scr'+'ipt></body></html>';
+  }
+  async function savePrintable(){
+    if(!dl){status.textContent='Printing is unavailable in this viewer. Open the guide in a web browser to print it.';return;}
+    status.textContent='Preparing a printable copy of the guide…';
+    try{
+      await dl.save({filename:'CYBHI-Behavioral-Health-Training-Crosswalk.html',data:await buildPrintable()});
+      status.textContent='Printable infographic saved. Open the file to print it or save it as a PDF.';
+    }catch(e){
+      status.textContent=(e&&e.code==='declined')?'Printable guide not saved.':'The printable guide could not be saved here. Open the guide in a web browser to print it.';
+    }
+  }
+  root.querySelector('#tg-print').addEventListener('click',function(){
+    printed=false;
+    try{ window.print(); }catch(e){}
+    setTimeout(function(){ if(!printed) savePrintable(); },600);
+  });
+
+})();
+</script>
+</div>
+<!-- ==================== PHIL TRAINING GUIDE: END ==================== -->
+
+</body>
+</html>
